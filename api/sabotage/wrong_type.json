@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "name": "Amina Bajrektarević",
+    "index": "IB101",
+    "year": 2,
+    "photoUrl": "https://raw.githubusercontent.com/rijadjahic/rmas-api/main/api/img/255974.png"
+  },
+  {
+    "id": "one",
+    "name": "Edin Džeko",
+    "index": "IB201",
+    "year": 2,
+    "photoUrl": "https://raw.githubusercontent.com/rijadjahic/rmas-api/main/api/img/626310.png"
+  }
+]
